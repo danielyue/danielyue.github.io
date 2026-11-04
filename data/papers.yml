@@ -25,6 +25,7 @@
     - { label: "Summary", href: "https://www.linkedin.com/feed/update/urn:li:activity:7445909449321390080/" }
   media:
     - { label: "NPR Morning Edition", href: "https://www.npr.org/2026/09/22/nx-s1-5945009/data-centers-are-a-flashpoint-in-the-u-s-but-what-happens-when-one-comes-to-town" }
+    - { label: "CBC News", href: "https://www.cbc.ca/news/canada/nova-scotia/data-centres-economic-benefits-9.7397675" }
     - { label: "Fortune", href: "https://fortune.com/2026/07/14/data-centers-urban-rural-jobs-study/" }
     - { label: "Atlanta Journal-Constitution", href: "https://www.ajc.com/opinion/2026/07/data-centers-benefit-better-off-cities-and-towns-more-than-rural-areas/" }
     - { label: "Yahoo Finance", href: "https://finance.yahoo.com/economy/policy/articles/economics-data-centers-creating-jobs-184943199.html" }

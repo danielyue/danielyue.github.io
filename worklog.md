@@ -1,5 +1,13 @@
 # Worklog
 
+## 2026-11-04 -- data-center press: CBC News
+
+- Added "CBC News" to the data-center paper's press chips, after NPR (`data/papers.yml`), and a Nov 2026 News line
+  (`data/news.yml`) for Andrew Lam's Nov 2 piece, "What economic benefits could AI data centres bring to Canadian
+  communities?" (quotes Daniel's written answers; links SSRN).
+- Left the bio's press sentence unchanged: CBC adds little there beyond NPR and CNN. The CBC video piece was not
+  added (Daniel's appearance unverified).
+
 ## 2026-10-14 -- paper status labels after the PNAS R&R
 
 - Open-models paper now "2nd Revise & Resubmit / PNAS"; I, Google now "2nd Revise & Resubmit / Management

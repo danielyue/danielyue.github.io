@@ -6,6 +6,10 @@
 #   link:  optional URL; rendered as a "→ Link" after the text
 #   label: optional link text (defaults to "Read")
 
+- date: "2026-11"
+  text: 'Data-center research featured in <em>CBC News</em>, "What economic benefits could AI data centres bring to Canadian communities?"'
+  link: "https://www.cbc.ca/news/canada/nova-scotia/data-centres-economic-benefits-9.7397675"
+
 - date: "2026-09"
   text: 'Commented on the AI boom and inflation in <em>CNN Business</em>, "Why the AI boom makes inflation harder to tame."'
   link: "https://www.cnn.com/2026/09/28/economy/ai-economy-inflation"
