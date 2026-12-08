@@ -1,5 +1,24 @@
 # Worklog
 
+## 2026-12-07 -- CV and site audit: office, dead award link, titles and review labels
+
+- Audit of the site against the CV and Daniel's records (paper statuses from each research repo's worklog and the
+  journals' decision letters). The live site matched the repo before these edits.
+- `data/site.yml`: office 4164 -> 4266 (he moved 9/11); the dissertation-award link in the bio pointed at a
+  research.gatech.edu page that now returns 404, so it goes to the Scheller news story instead.
+- `data/news.yml`: same award link fixed.
+- `data/papers.yml`: "Nailing Prediction" takes the SSRN title ("...Evidence on Tools and Skills in Predictive
+  Model Development").
+- `data/papers.yml`: "I, Google" takes the title it has had at Management Science since April ("Transfer Learning:
+  Unpacking Dual Affiliation and Breakthroughs in AI Research"); SSRN still shows the old title.
+- `data/papers.yml`: the data-center paper gets "Under Review / Management Science" (submitted 10/4), so the site
+  and CV agree.
+- Left as they were: the PyTorch paper keeps its public title until the Organization Science revision goes back
+  under the new one (due 1/4/2027); the PNAS and Organization Science labels were already right.
+- CV updated in parallel (`~/Code/cv/main.tex`, "Last Updated: December 2026"); the site's CV link is the Drive
+  `DNY_CV` file, which changes only when that file is replaced.
+- Built with `uv run scripts/build.py` and checked in a local preview. All edits approved by Daniel 12/7.
+
 ## 2026-11-04 -- data-center press: CBC News
 
 - Added "CBC News" to the data-center paper's press chips, after NPR (`data/papers.yml`), and a Nov 2026 News line
@@ -106,4 +125,4 @@
 - Published at <https://danielyue.github.io/> via the personal Pages convention
   (repo name matches username → served from the Actions artifact).
 
-Last updated: 2026-10-14
+Last updated: 2026-12-07

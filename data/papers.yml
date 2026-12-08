@@ -14,6 +14,7 @@
 - title: "The Local Economic Effects of Data Center Entry"
   authors: ["Daniel Yue", "Yiyang Zeng"]
   status: "Working Paper"
+  review: "Under Review · Management Science"
   tldr: >-
     Data center activation raises local employment by 3.5%, wages by 5%, and
     business formation by 4.7% — but these gains are concentrated in metros,
@@ -90,7 +91,7 @@
     significantly increased their participation, consistent with the
     governance change resolving complementors' hold-up concerns.
 
-- title: "I, Google: Estimating the Impact of Corporate Involvement on AI Research"
+- title: "Transfer Learning: Unpacking Dual Affiliation and Breakthroughs in AI Research"
   authors: ["Daniel Yue"]
   status: "Working Paper"
   review: "2nd Revise & Resubmit · Management Science"
@@ -109,7 +110,7 @@
     involvement does alter the direction of research to align more with the
     firm's commercial interests.
 
-- title: "Nailing Prediction: Experimental Evidence on the Impact of Tools in Predictive Model Development"
+- title: "Nailing Prediction: Experimental Evidence on Tools and Skills in Predictive Model Development"
   authors: ["Daniel Yue", "Paul Hamilton", "Iavor Bojinov"]
   status: "Working Paper"
   tldr: >-
