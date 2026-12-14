@@ -55,4 +55,4 @@ Inline comments at the top of each YAML file document field shapes. See also
 ## Credits
 
 Front-end design: static HTML, no framework; GoatCounter analytics only.
-Typography: Source Serif 4 + Inter via Google Fonts.
+Typography: Spectral + Inter via Google Fonts.

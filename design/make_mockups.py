@@ -94,8 +94,8 @@ bio = "".join(f"<p>{b}</p>" for b in S["bio"])
 # ---------------------------------------------------------------- A: Faculty classic
 def opt_a():
     css = """
-body{margin:0;background:#fff;color:#1d1d1f;font:17px/1.6 'Source Serif 4',Georgia,serif}
-a{color:#1f3a68;text-decoration:none} a:hover{text-decoration:underline}
+body{margin:0;background:#fff;color:#1d1d1f;font:17px/1.6 Spectral,Georgia,serif}
+a{color:#003057;text-decoration:none} a:hover{text-decoration:underline}
 .wrap{max-width:1000px;margin:0 auto;padding:56px 32px 80px}
 header h1{font-weight:500;font-size:44px;margin:0;letter-spacing:-.01em}
 header .t{font:15px/1.4 Inter,system-ui,sans-serif;color:#555;margin-top:6px}
@@ -108,7 +108,7 @@ header:after{content:"";position:absolute;left:0;bottom:-1px;width:72px;height:3
 .bio p{margin:0 0 14px}
 .tabs{display:flex;gap:8px;margin:40px 0 0 244px}
 .tabs span{font:500 13px Inter,system-ui,sans-serif;border:1px solid #cfcfcf;border-radius:999px;padding:5px 14px;color:#333}
-.tabs span.on{background:#1f3a68;border-color:#1f3a68;color:#fff}
+.tabs span.on{background:#003057;border-color:#003057;color:#fff}
 .list{margin-left:244px}
 .sec{border-bottom:1px solid #1d1d1f;padding-bottom:8px;margin-top:34px;color:#1d1d1f}
 .pp{padding:16px 0;border-bottom:1px solid #ececec}
@@ -117,8 +117,8 @@ header:after{content:"";position:absolute;left:0;bottom:-1px;width:72px;height:3
 .pp .st{font-style:italic;color:#444;font-size:15px;margin-top:2px}
 .pp .sum{margin:6px 0 0;font-size:16px;color:#333}
 .pp .ln{font:13.5px Inter,system-ui,sans-serif;margin-top:6px}
-.pp details{font:13.5px Inter,system-ui,sans-serif;margin-top:4px;color:#1f3a68}
-.pp details p{font:15px/1.55 'Source Serif 4',serif;color:#333}
+.pp details{font:13.5px Inter,system-ui,sans-serif;margin-top:4px;color:#003057}
+.pp details p{font:15px/1.55 Spectral,serif;color:#333}
 .course{padding:14px 0;border-bottom:1px solid #ececec} .course b{font-size:17px}
 .course .meta{font:14px Inter,system-ui,sans-serif;color:#666}
 .news{list-style:none;padding:0;margin:0;font-size:15.5px} .news li{display:grid;grid-template-columns:90px 1fr;padding:6px 0}
@@ -142,7 +142,7 @@ footer{margin:60px 0 0 244px;font:12.5px Inter,system-ui,sans-serif;color:#999}
 <div class="sec">Teaching</div>{courses}
 <div class="sec">News</div><ul class="news">{news}</ul></div>
 <footer>Last updated December 2026</footer></div>"""
-    return page("Option A: Faculty classic", "family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600", css, body)
+    return page("Option A: Faculty classic", "family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600", css, body)
 
 
 # ---------------------------------------------------------------- B: Working-paper typeset

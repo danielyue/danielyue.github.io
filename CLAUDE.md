@@ -11,8 +11,9 @@ as static HTML (no client-side rendering, so papers are crawlable), writes
 `_site/index.html` plus `_site/content.json`, and copies static assets.
 
 Design (since Dec 2026): a traditional faculty page modeled on close peers'
-sites (Mert Demirer's layout, Nagaraj-style "featured in" line), Source Serif 4
-and Inter, navy links, one Georgia Tech gold hairline, real headshot. The
+sites (Mert Demirer's layout, Nagaraj-style "featured in" line), Spectral and
+Inter, Georgia Tech navy links, one Tech Gold hairline (type and colors chosen
+not to clone Demirer, who uses Source Serif 4, Inter and #1f3a68), real headshot. The
 options considered and the peer sites behind them are in `design/` (mockups
 built by `uv run design/make_mockups.py`) and in
 `~/Code/admin/docs/2026-12-14-academic-website-redesign.html`. Avoid drifting
