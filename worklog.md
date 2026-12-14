@@ -1,5 +1,24 @@
 # Worklog
 
+## 2026-12-14 -- redesign as a traditional faculty page; text rewritten in Daniel's voice
+
+- Asked by Daniel: move away from the generic "Claude design" look toward the style of close peers' sites, with a few
+  flourishes, and remove or rewrite the AI-generated text. Work is on branch `redesign-2026-12`, not yet merged or
+  deployed.
+- Survey: 30 peers' sites (strategy, IS and innovation economists, PhD about 2017-2024) screenshotted and ranked; five
+  mockups built from the real data (`design/mockups/option-a.html` to `option-e.html`, generator
+  `design/make_mockups.py`). Report with links to every inspiration site:
+  `~/Code/admin/docs/2026-12-14-academic-website-redesign.html`.
+- Chosen: option A (Mert Demirer-style faculty page) plus the "Research featured in" outlet line from option C.
+  `index.html` is now a template; `scripts/build.py` renders bio, papers, courses and news into it as static HTML (no
+  client-side rendering; works without JS). Removed: animated hero canvas, hero lines, tweaks panel, drag grip, "No."
+  numbering, mono eyebrows. Photo is now the real GT headshot (`uploads/headshot-gt.jpg`, cropped from the 2025
+  Scheller headshot) instead of the illustrated portrait; `portrait.png` stays in the repo, unused.
+- Text: bio, paper summaries (`tldr`) and course descriptions rewritten with the writer model (essay option, from the
+  old text; picks and word-level fixes noted in the report). Abstracts replaced with each paper's own abstract,
+  verbatim from SSRN / ACM (one SSRN typo fixed: "principle puzzle" -> "principal puzzle").
+- Checked: build OK (6 papers, 2 courses), local preview at 1440 px and iPhone width, no console errors.
+
 ## 2026-12-07 -- CV and site audit: office, dead award link, titles and review labels
 
 - Audit of the site against the CV and Daniel's records (paper statuses from each research repo's worklog and the

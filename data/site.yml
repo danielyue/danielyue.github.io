@@ -1,5 +1,15 @@
-# Site-level content: sidebar, hero, bio, footer.
+# Site-level content: header, sidebar, bio, footer.
 # Paper and course entries live in papers.yml and courses.yml.
+
+name: "Daniel Yue"
+# Header line under the name.
+title: "Assistant Professor of Information Technology Management · Scheller College of Business, Georgia Tech"
+# Sidebar photo (path under the repo root; copied into _site/ by build.py).
+portrait: "uploads/headshot-gt.jpg"
+# Mailing address, shown under Contact in the sidebar.
+address: "800 West Peachtree St NW<br>Atlanta, GA 30308"
+# "Research featured in" line under the bio. Outlet names only, in order.
+featured_in: ["Financial Times", "NPR", "CNN", "Fortune", "South China Morning Post"]
 
 affiliation: >-
   Assistant Professor in the
@@ -22,20 +32,15 @@ contact:
   - k: Office
     v: "4266"
 
-# Candidate hero lines. The front-end picks one via heroLineIdx in index.html.
-heroLines:
-  - "Why do firms <em>openly share</em> innovative knowledge without directly profiting from it?"
-  - "Why do firms give away the things they could most profitably sell—<em>code, papers, models, data</em>—and what happens when they do?"
-  - "An economist of <em>open disclosure</em>: when companies share what they could keep."
-  - "Studying the quiet economics of <em>openness</em>—in AI, in science, and in the firms that power both."
-  - "When is <em>giving knowledge away</em> a firm's best strategy—and what does that mean for the rest of us?"
 
+# Bio paragraphs: rewritten 2026-12-14 with Daniel's writer model (essay option,
+# from the earlier text); links re-attached by hand.
 bio:
-  - "I study the economics of <em>open disclosure</em> — when and why firms share innovative knowledge without directly profiting from it. I primarily study the AI industry through empirical research on scientific publications and open source software."
-  - 'My work has been recognized with awards from the Academy of Management TIM division for my <a href="https://www.scheller.gatech.edu/news/2025/daniel-yue-best-dissertation-academy-of-management.html">dissertation</a> and for <a href="https://tim.aom.org/news/newsletter-june-2025">work studying PyTorch''s governance</a>, and cited as evidence in <a href="https://www.brookings.edu/articles/from-open-internet-to-open-intelligence-why-ais-market-structure-matters-more-than-ever/">an address to the European Parliament</a> on the state of open models. My research and commentary have been featured in outlets including the <em>Financial Times</em>, NPR''s <em>Morning Edition</em>, CNN, <em>Fortune</em>, and the <em>South China Morning Post</em>.'
-  - 'I am also a <a href="https://www.microsoft.com/en-us/research/articles/announcing-the-ai-economy-institutes-third-cohort-of-senior-fellows/">Senior Fellow of the Microsoft AI Economy Institute</a> and an invited researcher with the <a href="https://www.povertyactionlab.org/initiative/science-progress-initiative-sfpi">Science for Progress Initiative</a> at J-PAL.'
-  - "At Georgia Tech, I teach courses on the application of generative AI to business and to business research, spanning the undergraduate, MBA, and PhD levels."
-  - "Before Georgia Tech, I completed my PhD at Harvard Business School, my undergrad in Physics at Harvard College, and worked as a product manager of analytics software at Mastercard."
+  - 'I am an assistant professor of Information Technology Management at Georgia Tech''s Scheller College of Business. My research studies the economics of <em>open disclosure</em>, focusing on when and why innovative knowledge is shared by firms without directly profiting. Most of my work has focused on the AI industry, with empirical research studying scientific publications and open source software.'
+  - 'My work has been recognized with awards from the Academy of Management TIM division for both my <a href="https://www.scheller.gatech.edu/news/2025/daniel-yue-best-dissertation-academy-of-management.html">dissertation</a> and my <a href="https://tim.aom.org/news/newsletter-june-2025">study of PyTorch''s governance</a>. It has also been cited as evidence in <a href="https://www.brookings.edu/articles/from-open-internet-to-open-intelligence-why-ais-market-structure-matters-more-than-ever/">an address to the European Parliament</a> on the state of open models. My research and commentary have appeared in the <em>Financial Times</em>, NPR''s <em>Morning Edition</em>, CNN, <em>Fortune</em>, and the <em>South China Morning Post</em>.'
+  - 'I also serve as a <a href="https://www.microsoft.com/en-us/research/articles/announcing-the-ai-economy-institutes-third-cohort-of-senior-fellows/">Senior Fellow of the Microsoft AI Economy Institute</a> and an invited researcher with the <a href="https://www.povertyactionlab.org/initiative/science-progress-initiative-sfpi">Science for Progress Initiative</a> at J-PAL.'
+  - 'At Georgia Tech, I teach courses about the use of generative AI in business and in business research to undergraduates, MBAs, and PhDs.'
+  - 'Prior to Georgia Tech, I completed my PhD at Harvard Business School and my undergrad in Physics at Harvard College. I also worked as a product manager of analytics software at Mastercard.'
 
 # Shown in the footer. Auto-generated from today's date if left blank.
 updated: ""

@@ -13,9 +13,9 @@
   level: "Undergrad + Masters"
   semesters: ["Spring 2025", "Spring 2026"]
   desc: >-
-    Principles for navigating AI's evolving landscape and unlocking its
-    potential in any organization. Students leave able to read AI technology
-    critically, evaluate business applications, and reason about industry
+    This course focuses on understanding AI in flux and how to apply it within
+    any organization. Students will learn to think critically about AI
+    technology, assess business applications, and understand AI industry
     dynamics.
   topics: ["Generative AI", "AI Applications", "AI Industry"]
   links:
@@ -28,10 +28,11 @@
   semesters: ["Fall 2025"]
   semesterNote: "5 students · Course 5.0/5.0 · Instructor 5.0/5.0"
   desc: >-
-    A course on the often-invisible infrastructure of empirical research:
-    data collection, conceptualization, and validation. We cover modern
-    tools — web scraping, databases, data warehouses, LLMs, cloud
-    clusters — in service of the question: what can we now feasibly answer?
+    This is a PhD course that focuses on the unseen aspects of empirical
+    research: data collection, concept development, and measure validation. We
+    use modern tools like web scraping, databases, data warehouses, LLMs, and
+    cloud computing clusters, while always asking the question: what can we
+    feasibly learn?
   topics: ["Data Collection", "Validation", "LLM-Assisted Research"]
   links:
     - { label: "Syllabus", href: "https://equal-rondeletia-eec.notion.site/MGT-7609-Observational-Studies-in-Information-Systems-2460f068eb46804586c1f53e8e33908e" }

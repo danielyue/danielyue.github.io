@@ -3,23 +3,23 @@
 Personal academic website for Daniel Yue. Live at <https://danielyue.github.io/>.
 
 Content-driven static site. Source of truth is YAML under `data/`; a Python
-build step compiles that into `content.json` and assembles a self-contained
-`_site/` directory that the single-file front-end (`index.html`) fetches at
-load time.
+build step renders it into the `index.html` template as static HTML and
+assembles a self-contained `_site/` directory (plus `content.json` with the
+same data).
 
 ## Layout
 
 ```
 .
 ├── data/                    Source of truth — edit these
-│   ├── site.yml             Bio, affiliation, contact, hero lines
+│   ├── site.yml             Name, title, portrait, bio, contact, outlets
 │   ├── papers.yml           Papers (working + published)
 │   └── courses.yml          Courses taught
 ├── scripts/
 │   └── build.py             YAML + static assets → _site/
-├── index.html               Front-end (layout, styles, JS)
-├── portrait.png             Sidebar portrait
-├── uploads/                 Other static images
+├── index.html               Page template (layout, styles, slots)
+├── uploads/                 Images (headshot-gt.jpg is the sidebar photo)
+├── design/                  Redesign mockups + generator (not deployed)
 ├── _site/                   Build output (gitignored)
 └── .github/workflows/
     └── deploy.yml           GitHub Actions → Pages
@@ -42,8 +42,7 @@ python3 -m http.server --directory _site 8000
 ## Schemas
 
 Inline comments at the top of each YAML file document field shapes. See also
-`index.html`'s own `HOW TO UPDATE THIS SITE` block for the full contract
-between the front-end and `content.json`.
+`index.html`'s own `HOW TO UPDATE THIS SITE` block and `scripts/build.py`.
 
 ## Deployment
 
@@ -55,5 +54,5 @@ between the front-end and `content.json`.
 
 ## Credits
 
-Front-end design: content-driven, no framework, no trackers. Typography:
-Newsreader + JetBrains Mono via Google Fonts.
+Front-end design: static HTML, no framework; GoatCounter analytics only.
+Typography: Source Serif 4 + Inter via Google Fonts.

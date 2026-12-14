@@ -4,11 +4,20 @@ Personal academic website for Daniel Yue. Live at <https://danielyue.github.io/>
 
 ## What this repo is
 
-A content-driven static site. The front-end (`index.html`) is a single
-self-contained HTML file with inline CSS and JS. It fetches `content.json`
-at load time to populate the page. YAML files under `data/` are the source
-of truth; `scripts/build.py` compiles them into `_site/content.json` and
-copies static assets into `_site/`.
+A content-driven static site. `index.html` is a template with inline CSS and
+double-brace slots (`{{BIO}}`, `{{WORKING_PAPERS}}`, ...). YAML files under
+`data/` are the source of truth; `scripts/build.py` renders them into the slots
+as static HTML (no client-side rendering, so papers are crawlable), writes
+`_site/index.html` plus `_site/content.json`, and copies static assets.
+
+Design (since Dec 2026): a traditional faculty page modeled on close peers'
+sites (Mert Demirer's layout, Nagaraj-style "featured in" line), Source Serif 4
+and Inter, navy links, one Georgia Tech gold hairline, real headshot. The
+options considered and the peer sites behind them are in `design/` (mockups
+built by `uv run design/make_mockups.py`) and in
+`~/Code/admin/docs/2026-12-14-academic-website-redesign.html`. Avoid drifting
+back to the generic "AI site" look: no animated hero, no mono eyebrows, no
+warm-paper texture, no tweak panels.
 
 No Quarto, no framework — just Python + HTML. If blog posts or other
 `.qmd`-driven pages become useful later, adding Quarto on top is
@@ -33,16 +42,21 @@ python3 -m http.server --directory _site 8000
 
 | File | Purpose |
 |------|---------|
-| `data/site.yml` | Affiliation, bio, contact, hero lines, updated date |
+| `data/site.yml` | Name, title line, portrait, address, "featured in" outlets, bio, contact, updated date |
 | `data/papers.yml` | Papers (working + published), sorted newest-first |
 | `data/courses.yml` | Courses taught |
 | `scripts/build.py` | YAML + static → `_site/` |
-| `index.html` | Front-end (edit rarely, for design changes only) |
+| `data/news.yml` | News list, newest first |
+| `index.html` | Page template: layout and CSS (edit for design changes only) |
+| `design/` | Redesign mockups and their generator (not deployed) |
 | `.github/workflows/deploy.yml` | GitHub Actions pipeline |
 
 ## Conventions
 
 - Paper authors: `"Daniel Yue"` is auto-highlighted; keep that exact spelling.
+- Text on the site is in Daniel's voice: new bio/summary prose goes through the
+  writer model (`/writer`, option `essay`, `--from draft`); abstracts are the
+  papers' own abstracts, verbatim.
 - Paper `status`: `"Working Paper"` or `"Published"`. A `review` field on
   working papers surfaces R&R / revision states.
 - Link `label` should be the source name (`"SSRN"`, `"arXiv"`, `"ACM"`), not
