@@ -18,6 +18,9 @@
   old text; picks and word-level fixes noted in the report). Abstracts replaced with each paper's own abstract,
   verbatim from SSRN / ACM (one SSRN typo fixed: "principle puzzle" -> "principal puzzle").
 - Checked: build OK (6 papers, 2 courses), local preview at 1440 px and iPhone width, no console errors.
+- Type and colors changed after noticing Demirer uses the same Source Serif 4 / Inter / #1f3a68: now Spectral, GT navy
+  #003057 and Tech Gold, so the page does not clone his.
+- Commits: `496ecf0` (redesign, text), `018f35e` (type and colors). Deploy = merge to main and push.
 
 ## 2026-12-07 -- CV and site audit: office, dead award link, titles and review labels
 
