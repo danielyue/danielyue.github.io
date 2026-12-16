@@ -10,6 +10,7 @@
   as in the abstract, not where utilities have "limited competition".
 - `index.html`: the section tabs now highlight the one you clicked on tall windows (at 2560x1400 the page ended before
   Teaching or News reached the top, so "Research" stayed lit); opened abstracts use the full column width.
+- Checked: live page identical to the local build. Commit: `0861c90`.
 
 ## 2026-12-14 -- redesign as a traditional faculty page; text rewritten in Daniel's voice
 
@@ -158,4 +159,4 @@
 - Published at <https://danielyue.github.io/> via the personal Pages convention
   (repo name matches username → served from the Actions artifact).
 
-Last updated: 2026-12-07
+Last updated: 2026-12-16
