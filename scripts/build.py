@@ -169,10 +169,6 @@ def render_index(site: dict, content: dict) -> str:
     papers = content["papers"]
     working = [p for p in papers if p.get("status", "Working Paper") != "Published"]
     published = [p for p in papers if p.get("status") == "Published"]
-    featured = ""
-    if site.get("featured_in"):
-        featured = ('<div class="featured"><span class="label">Research featured in</span>'
-                    + "".join(f'<span class="outlet">{o}</span>' for o in site["featured_in"]) + "</div>")
     slots = {
         "NAME": site.get("name", ME),
         "TITLE": site.get("title", ""),
@@ -180,7 +176,6 @@ def render_index(site: dict, content: dict) -> str:
         "CV": site["cv"],
         "SIDEBAR": render_sidebar(site),
         "BIO": "\n      ".join(f"<p>{b}</p>" for b in site["bio"]),
-        "FEATURED": featured,
         "WORKING_PAPERS": "\n    ".join(render_paper(p) for p in working),
         "PUBLICATIONS": "\n    ".join(render_paper(p) for p in published),
         "COURSES": "\n    ".join(render_course(c) for c in content["courses"]),

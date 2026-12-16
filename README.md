@@ -12,7 +12,7 @@ same data).
 ```
 .
 ├── data/                    Source of truth — edit these
-│   ├── site.yml             Name, title, portrait, bio, contact, outlets
+│   ├── site.yml             Name, title, portrait, bio, contact
 │   ├── papers.yml           Papers (working + published)
 │   └── courses.yml          Courses taught
 ├── scripts/

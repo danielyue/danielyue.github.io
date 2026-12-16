@@ -1,5 +1,16 @@
 # Worklog
 
+## 2026-12-16 -- redesign approved and published
+
+- Daniel reviewed the built `redesign-2026-12` branch and approved it; merged to `main`, which deploys.
+- At his request: removed the "Research featured in" line (the bio already names the outlets) and the bio's first
+  sentence (it repeated the header).
+- Wording corrected: the bio now says the dissertation won the AOM TIM award and the PyTorch paper was a top-3 finalist
+  (it had implied both won); the data-center summary says prices rise where fewer utilities are shared across counties,
+  as in the abstract, not where utilities have "limited competition".
+- `index.html`: the section tabs now highlight the one you clicked on tall windows (at 2560x1400 the page ended before
+  Teaching or News reached the top, so "Research" stayed lit); opened abstracts use the full column width.
+
 ## 2026-12-14 -- redesign as a traditional faculty page; text rewritten in Daniel's voice
 
 - Asked by Daniel: move away from the generic "Claude design" look toward the style of close peers' sites, with a few

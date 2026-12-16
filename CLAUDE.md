@@ -11,7 +11,7 @@ as static HTML (no client-side rendering, so papers are crawlable), writes
 `_site/index.html` plus `_site/content.json`, and copies static assets.
 
 Design (since Dec 2026): a traditional faculty page modeled on close peers'
-sites (Mert Demirer's layout, Nagaraj-style "featured in" line), Spectral and
+sites (Mert Demirer's layout), Spectral and
 Inter, Georgia Tech navy links, one Tech Gold hairline (type and colors chosen
 not to clone Demirer, who uses Source Serif 4, Inter and #1f3a68), real headshot. The
 options considered and the peer sites behind them are in `design/` (mockups
@@ -43,7 +43,7 @@ python3 -m http.server --directory _site 8000
 
 | File | Purpose |
 |------|---------|
-| `data/site.yml` | Name, title line, portrait, address, "featured in" outlets, bio, contact, updated date |
+| `data/site.yml` | Name, title line, portrait, address, bio, contact, updated date |
 | `data/papers.yml` | Papers (working + published), sorted newest-first |
 | `data/courses.yml` | Courses taught |
 | `scripts/build.py` | YAML + static → `_site/` |

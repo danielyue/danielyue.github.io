@@ -16,8 +16,7 @@
      fills each double-brace slot below with static HTML and writes _site/index.html.
      Edit this file only for layout and styling.
      Design (Dec 2026): a traditional faculty page modeled on peers' sites
-     (layout after Mert Demirer and Kyle Myers, "featured in" line after
-     Abhishek Nagaraj; type and colors are our own: Spectral, GT navy and gold); options and inspiration in
+     (layout after Mert Demirer and Kyle Myers; type and colors are our own: Spectral, GT navy and gold); options and inspiration in
      design/mockups/ and the admin repo's 2026-12-14 redesign report.
      ======================================================================
 -->
@@ -53,9 +52,6 @@
   .side p{font:14px/1.65 var(--sans);margin:0;overflow-wrap:anywhere}
   .side .email{font-size:12.5px;white-space:nowrap}
   .bio p{margin:0 0 14px}
-  .featured{margin:22px 0 0;padding-top:16px;border-top:1px solid var(--rule-2);display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline}
-  .featured .label{flex-basis:100%;font:600 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
-  .featured .outlet{font-style:italic;font-size:17px;color:var(--ink-2)}
 
   .content{margin-left:244px}
   .tabs{display:flex;gap:8px;margin:40px 0 0;position:sticky;top:0;background:#fff;padding:10px 0;z-index:2}
@@ -72,7 +68,7 @@
   .paper .links{font:13.5px/1.6 var(--sans);margin-top:6px;color:var(--mute)}
   .paper details{font:13.5px var(--sans);margin-top:4px}
   .paper summary{cursor:pointer;color:var(--link);width:max-content}
-  .paper details p{font:15.5px/1.6 var(--serif);color:#333;margin:8px 0 4px;max-width:68ch}
+  .paper details p{font:15.5px/1.6 var(--serif);color:#333;margin:8px 0 4px}
 
   .course{padding:14px 0;border-bottom:1px solid var(--rule-2)}
   .course .ti{font-weight:600;font-size:17.5px}
@@ -115,7 +111,6 @@
     </div>
     <div class="bio">
       {{BIO}}
-      {{FEATURED}}
     </div>
   </div>
 
@@ -150,14 +145,26 @@
   (function(){
     var tabs = document.querySelectorAll('.tabs a[href^="#"]');
     var ids = Array.prototype.map.call(tabs, function(a){ return a.getAttribute('href').slice(1); });
+    var picked = null, pickedAt = 0;
+    function mark(id){
+      tabs.forEach(function(a){ a.classList.toggle('on', a.getAttribute('href') === '#' + id); });
+    }
     function onScroll(){
+      // Right after a click, keep the clicked tab: on tall windows the page ends before the section reaches the top.
+      if (picked && Date.now() - pickedAt < 400) { mark(picked); return; }
+      picked = null;
       var cur = ids[0];
       ids.forEach(function(id){
         var el = document.getElementById(id);
         if (el && el.getBoundingClientRect().top < 120) cur = id;
       });
-      tabs.forEach(function(a){ a.classList.toggle('on', a.getAttribute('href') === '#' + cur); });
+      var root = document.documentElement;
+      if (window.scrollY > 0 && window.innerHeight + window.scrollY >= root.scrollHeight - 2) cur = ids[ids.length - 1];
+      mark(cur);
     }
+    tabs.forEach(function(a){
+      a.addEventListener('click', function(){ picked = a.getAttribute('href').slice(1); pickedAt = Date.now(); mark(picked); });
+    });
     document.addEventListener('scroll', onScroll, {passive:true});
     onScroll();
   })();
